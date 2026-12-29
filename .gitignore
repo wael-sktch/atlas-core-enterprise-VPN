@@ -1,0 +1,13 @@
+*.ovpn
+*.key
+*.pem
+*.p12
+*.pfx
+*.db
+*.sqlite*
+*.env
+*.xml
+__pycache__/
+private-evidence/
+raw-logs/
+backups/
